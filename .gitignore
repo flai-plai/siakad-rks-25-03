@@ -26,7 +26,7 @@ composer.phar
 
 # phpunit itself is not needed
 phpunit.phar
-# local phpunit config
+# local phpunit configTest-Path config/db.php
 /phpunit.xml
 
 tests/_output/*
@@ -34,3 +34,5 @@ tests/_support/_generated
 
 #vagrant folder
 /.vagrant
+
+/config/db.php
