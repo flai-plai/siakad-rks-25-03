@@ -14,12 +14,18 @@ $items = [
         'url' => ['/site/index'],
     ],
     [
-        'label' => 'About',
-        'url' => ['/site/about'],
+        'label' => 'Gii',
+        'url' => ['/gii'],
+        'visible' => YII_ENV_DEV,
     ],
     [
-        'label' => 'Contact',
-        'url' => ['/site/contact'],
+    'label' => 'Master Data',
+    'items' => [
+        [
+            'label' => 'Lecturers',
+            'url' => ['/lecturers/index'],
+        ],
+    ],
     ],
     [
         'label' => 'Login',
