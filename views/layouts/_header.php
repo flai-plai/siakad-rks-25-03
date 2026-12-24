@@ -19,24 +19,21 @@ $items = [
         'visible' => YII_ENV_DEV,
     ],
     [
-<<<<<<< HEAD
-    'label' => 'Master Data',
-    'items' => [
-        [
-            'label' => 'Lecturers',
-            'url' => ['/lecturers/index'],
-        ],
-    ],
-=======
-        'label' => 'master data',
+        'label' => 'Master Data',
         'items' => [
-            ['label' => 'Courses', 'url' => ['/courses/index']],
+            [
+                'label' => 'Lecturers',
+                'url' => ['/lecturers/index'],
+            ],
+            [
+                'label' => 'Courses',
+                'url' => ['/courses/index'],
+            ],
+            [
+                'label' => 'Study Programs',
+                'url' => ['/study-programs/index'],
+            ],
         ],
-    ],
-    [
-        'label' => 'Contact',
-        'url' => ['/site/contact'],
->>>>>>> 337804815b6e9877e582c1486ab827d1e3bc4576
     ],
     [
         'label' => 'Login',
