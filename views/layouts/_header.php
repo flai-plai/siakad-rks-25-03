@@ -21,19 +21,14 @@ $items = [
     [
         'label' => 'Master Data',
         'items' => [
-            [
-                'label' => 'Lecturers',
-                'url' => ['/lecturers/index'],
-            ],
-            [
-                'label' => 'Courses',
-                'url' => ['/courses/index'],
-            ],
-            [
-                'label' => 'Study Programs',
-                'url' => ['/study-programs/index'],
-            ],
+            ['label' => 'Lecturers', 'url' => ['/lecturers/index']],
+            ['label' => 'Study Programs', 'url' => ['/study-programs/index']],
+            ['label' => 'Courses', 'url' => ['/courses/index']],
         ],
+    ],
+    [
+        'label' => 'Contact',
+        'url' => ['/site/contact'],
     ],
     [
         'label' => 'Login',
@@ -49,7 +44,7 @@ $items = [
         ],
         'visible' => !Yii::$app->user->isGuest,
     ],
-];
+    ];
 
 ?>
 <header id="header">

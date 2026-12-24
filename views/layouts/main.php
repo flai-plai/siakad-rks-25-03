@@ -21,13 +21,15 @@ $this->render('_head');
 <body class="d-flex flex-column h-100">
 <?php $this->beginBody() ?>
 
+<?php if (!Yii::$app->user->isGuest) { ?>
 <?= $this->render('_header') ?>
+<?php } ?>
 
 <main id="main" class="flex-grow-1" role="main">
     <div class="container">
-        <?php if (!empty($this->params['breadcrumbs'])): ?>
+        <?php if (!empty($this->params['breadcrumbs'])) { ?>
             <?= Breadcrumbs::widget(['links' => $this->params['breadcrumbs']]) ?>
-        <?php endif ?>
+        <?php } ?>
         <?= Alert::widget() ?>
         <?= $content ?>
     </div>
