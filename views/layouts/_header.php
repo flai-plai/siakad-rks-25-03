@@ -19,6 +19,7 @@ $items = [
         'visible' => YII_ENV_DEV,
     ],
     [
+<<<<<<< HEAD
     'label' => 'Master Data',
     'items' => [
         [
@@ -26,6 +27,16 @@ $items = [
             'url' => ['/lecturers/index'],
         ],
     ],
+=======
+        'label' => 'master data',
+        'items' => [
+            ['label' => 'Courses', 'url' => ['/courses/index']],
+        ],
+    ],
+    [
+        'label' => 'Contact',
+        'url' => ['/site/contact'],
+>>>>>>> 337804815b6e9877e582c1486ab827d1e3bc4576
     ],
     [
         'label' => 'Login',
