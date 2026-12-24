@@ -18,6 +18,12 @@ $items = [
         'url' => ['/site/about'],
     ],
     [
+        'label' => 'master data',
+        'items' => [
+            ['label' => 'Courses', 'url' => ['/courses/index']],
+        ],
+    ],
+    [
         'label' => 'Contact',
         'url' => ['/site/contact'],
     ],
